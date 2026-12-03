@@ -12,7 +12,7 @@ docs/
     diagrams/      Mermaid sources, PNGs, and the page build scripts
   report-3/        Report Three (Full and Part One) and reviews against the code
   demo-1/          Demo 1 e-archive (1_code … 5_documentation)
-    slides/        presentation source and built deck
+  demo-2/          Demo 2 e-archive
 ```
 
 ## Proposal: [`proposal/`](proposal/)
@@ -64,6 +64,8 @@ Laid out as the course's e-archive: `1_code/`, `2_unit_testing/`,
 five required PDFs are in `5_documentation/`; `slides/` and `documents/` hold
 their HTML sources. [`demo-1/README.md`](demo-1/README.md) says what to open
 first.
+
+## Demo 2: [`demo-1/`](demo-2/README.md)
 
 ## Keeping this folder safe
 
